@@ -1,0 +1,25 @@
+# Cisco Packet Tracer backups / temp
+*.pkt.bak
+*.pka.bak
+~$*
+
+# OS files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# Editor / IDE
+.vscode/
+.idea/
+*.swp
+*~
+
+# Office temp files
+~$*.docx
+~$*.pptx
+~$*.xlsx
